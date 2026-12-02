@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#082d3a">
+    <title>Panel | Bienestar SENA</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/global.css">
+    <link rel="stylesheet" href="assets/css/admin-general.css">
+    <link rel="stylesheet" href="assets/css/admin-area.css">
+    <link rel="stylesheet" href="assets/css/aprendiz-nuevo.css">
+    <link rel="stylesheet" href="assets/css/aprendiz-antiguo.css">
+</head>
+
+<body class="app-body">
+    <div class="app-shell">
+        <aside class="sidebar" id="sidebar"><a class="brand-lockup" href="app.html"><img class="brand-logo"
+                    src="assets/img/logo-sena.png" alt="Logo SENA"><span>BIENESTAR <b>SENA</b></span></a>
+            <div class="side-user">
+                <div class="avatar" id="sideAvatar">U</div>
+                <div><strong id="sideName">Usuario</strong><small id="sideRole">Perfil</small></div>
+            </div>
+            <nav id="mainNav" class="main-nav" aria-label="Navegación principal"></nav>
+            <div class="sidebar-bottom">
+                <div class="help-mini"><b>¿Necesitas ayuda?</b><small>Consulta los servicios de
+                        bienestar.</small><button data-view="servicios">Ver servicios ↗</button></div><button
+                    class="nav-item logout" id="logoutBtn"><span>↪</span> Cerrar sesión</button>
+            </div>
+        </aside>
+        <div class="app-main">
+            <header class="topbar"><button class="icon-btn mobile-menu" id="menuToggle"
+                    aria-label="Abrir menú">☰</button>
+                <div class="breadcrumb"><span>Bienestar SENA</span><span>/</span><b id="crumbCurrent">Resumen</b></div>
+                <div class="top-actions"><span class="top-date" id="todayLabel"></span><button class="icon-btn"
+                        id="notificationBtn" aria-label="Notificaciones">♧</button><button class="user-chip"
+                        id="profileShortcut"><span class="avatar small" id="topAvatar">U</span><span
+                            id="topName">Usuario</span><span>⌄</span></button></div>
+            </header>
+            <main id="viewRoot" class="view-root" tabindex="-1">
+                <div class="loading-state">Cargando tu espacio de bienestar…</div>
+            </main>
+            <footer class="app-footer">Bienestar al Aprendiz · SENA <span>Prototipo funcional local</span></footer>
+        </div>
+    </div>
+    <div class="toast-region" id="toastRegion" aria-live="polite"></div>
+    <dialog class="modal" id="genericModal">
+        <div class="modal-card" id="genericModalContent"></div>
+    </dialog>
+    <script src="assets/js/app.js" defer></script>
+</body>
+
+</html>

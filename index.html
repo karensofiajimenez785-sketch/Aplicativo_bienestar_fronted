@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#082d3a">
+  <meta name="description" content="Portal de Bienestar al Aprendiz SENA">
+  <title>Bienestar SENA | Iniciar sesión</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/global.css">
+</head>
+
+<body class="auth-page">
+  <main class="auth-layout">
+    <section class="auth-brand">
+      <a class="brand-lockup" href="index.html"><img class="brand-logo" src="assets/img/logo-sena.png"
+          alt="Logo SENA"><span>BIENESTAR <b>SENA</b></span></a>
+      <div class="brand-copy"><span class="eyebrow light">BIENESTAR AL APRENDIZ</span>
+        <h1>Tu bienestar también hace parte de tu formación.</h1>
+        <p>Un espacio para descubrir servicios, participar en actividades y acompañar tu experiencia en el SENA.</p>
+      </div>
+      <div class="brand-foot"><span class="status-dot"></span> Portal institucional de demostración</div>
+    </section>
+    <section class="auth-panel">
+      <div class="auth-card">
+        <div class="mobile-brand"><img class="brand-logo" src="assets/img/logo-sena.png" alt="Logo SENA"><b>BIENESTAR
+            SENA</b></div>
+        <div class="auth-heading"><span class="eyebrow">BIENVENIDO/A</span>
+          <h2>Iniciar sesión</h2>
+          <p>Ingresa con las credenciales de tu cuenta.</p>
+        </div>
+        <form id="loginForm" class="form-stack" novalidate>
+          <label>Correo electrónico<input id="loginEmail" type="email" autocomplete="username"
+              placeholder="nombre@misena.edu.co" required></label>
+          <label>Contraseña<div class="password-wrap"><input id="loginPassword" type="password"
+                autocomplete="current-password" placeholder="Ingresa tu contraseña" required><button
+                class="password-toggle" type="button" data-toggle-password="loginPassword"
+                aria-label="Mostrar contraseña">◉</button></div></label>
+          <div class="form-between"><label class="check-label"><input type="checkbox" id="rememberMe"> Recordarme en
+              este dispositivo</label><a href="pages/recuperar.html">¿Olvidaste tu contraseña?</a></div>
+          <button class="btn btn-primary btn-full" type="submit">Ingresar <span>→</span></button>
+          <p class="form-message" id="loginMessage" role="alert"></p>
+        </form>
+        <div class="auth-divider"><span>¿Aún no tienes cuenta?</span></div>
+        <a class="btn btn-outline btn-full" href="pages/registro.html">Crear cuenta de aprendiz</a>
+        <button class="demo-link" type="button" id="openDemo">Explorar perfiles de demostración <span>↗</span></button>
+        <p class="security-note">⌑ Acceso protegido · No compartas tus credenciales.</p>
+      </div>
+      <footer class="auth-footer">© 2026 Bienestar al Aprendiz · SENA</footer>
+    </section>
+  </main>
+  <dialog class="modal" id="demoDialog">
+    <form method="dialog" class="modal-card" id="demoGateForm"><button class="modal-close"
+        aria-label="Cerrar">×</button><span class="eyebrow">ENTORNO DE PRUEBAS</span>
+      <h2>Acceso de demostración</h2>
+      <p>Este acceso permite probar perfiles ficticios. Ingresa la clave de demostración para continuar.</p><label>Clave
+        de demostración<input id="demoKey" type="password" placeholder="Clave de acceso" required></label>
+      <p class="form-message" id="demoMessage" role="alert"></p><button class="btn btn-primary btn-full"
+        type="submit">Continuar</button><small>Este modo no concede permisos institucionales reales.</small>
+    </form>
+  </dialog>
+  <dialog class="modal" id="demoProfiles">
+    <form method="dialog" class="modal-card"><button class="modal-close" aria-label="Cerrar">×</button><span
+        class="eyebrow">CUENTAS FICTICIAS</span>
+      <h2>Elige un perfil para probar</h2>
+      <p>Selecciona una cuenta de prueba. No estás eligiendo el rol de una cuenta real.</p>
+      <div id="demoProfileList" class="demo-profile-list"></div><button class="btn btn-ghost btn-full"
+        value="cancel">Cancelar</button>
+    </form>
+  </dialog>
+  <script src="assets/js/auth.js" defer></script>
+</body>
+
+</html>

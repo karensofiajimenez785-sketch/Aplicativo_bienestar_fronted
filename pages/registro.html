@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Crear cuenta | Bienestar SENA</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/global.css">
+</head>
+
+<body class="auth-page">
+    <main class="auth-layout">
+        <section class="auth-brand"><a class="brand-lockup" href="../index.html"><img class="brand-logo"
+                    src="../assets/img/logo-sena.png" alt="Logo SENA"><span>BIENESTAR <b>SENA</b></span></a>
+            <div class="brand-copy"><span class="eyebrow light">CREA TU CUENTA</span>
+                <h1>Comienza a vivir tu experiencia de bienestar.</h1>
+                <p>Regístrate para consultar actividades, servicios y oportunidades para aprendices.</p>
+            </div>
+        </section>
+        <section class="auth-panel">
+            <div class="auth-card wide"><a class="back-link" href="../index.html">← Volver al inicio de sesión</a>
+                <div class="auth-heading"><span class="eyebrow">REGISTRO DE APRENDIZ</span>
+                    <h2>Crear cuenta</h2>
+                    <p>Completa tus datos. Las cuentas nuevas quedan pendientes de validación.</p>
+                </div><button class="btn btn-google btn-full" id="googleRegister" type="button"><b
+                        class="google-g">G</b> Continuar con Google</button>
+                <div class="auth-divider"><span>o regístrate manualmente</span></div>
+                <form id="registerForm" class="form-stack" novalidate>
+                    <div class="form-grid"><label>Nombres<input name="firstName" required autocomplete="given-name"
+                                placeholder="Tus nombres"></label><label>Apellidos<input name="lastName" required
+                                autocomplete="family-name" placeholder="Tus apellidos"></label><label>Tipo de
+                            documento<select name="documentType" required>
+                                <option value="">Selecciona</option>
+                                <option>CC</option>
+                                <option>TI</option>
+                                <option>CE</option>
+                                <option>Pasaporte</option>
+                            </select></label><label>Número de documento<input name="document" required
+                                inputmode="numeric" placeholder="Número de documento"></label><label>Correo
+                            institucional<input name="email" type="email" required
+                                placeholder="usuario@misena.edu.co"></label><label>Teléfono<input name="phone"
+                                type="tel" required placeholder="300 000 0000"></label><label>Ficha de formación<input
+                                name="record" required placeholder="Número de ficha"></label><label>Programa de
+                            formación<input name="program" required
+                                placeholder="Nombre del programa"></label><label>Centro de formación<select
+                                name="center" required>
+                                <option value="">Selecciona un centro</option>
+                                <option>Centro de Gestión Administrativa</option>
+                                <option>Centro de Electricidad, Electrónica y Telecomunicaciones</option>
+                                <option>Centro de Servicios Financieros</option>
+                                <option>Otro centro</option>
+                            </select></label><label>Jornada<select name="schedule" required>
+                                <option value="">Selecciona</option>
+                                <option>Diurna</option>
+                                <option>Nocturna</option>
+                                <option>Mixta</option>
+                                <option>Virtual</option>
+                            </select></label><label>Contraseña<input name="password" type="password" minlength="8"
+                                required autocomplete="new-password"
+                                placeholder="Mínimo 8 caracteres"></label><label>Confirmar contraseña<input
+                                name="confirmPassword" type="password" minlength="8" required
+                                autocomplete="new-password" placeholder="Repite la contraseña"></label></div><label
+                        class="check-label terms"><input type="checkbox" name="terms" required> Confirmo que la
+                        información suministrada es correcta y acepto el tratamiento de datos.</label>
+                    <p class="form-message" id="registerMessage" role="alert"></p><button
+                        class="btn btn-primary btn-full" type="submit">Enviar solicitud de registro →</button>
+                </form>
+                <p class="security-note">Tu solicitud se registra como aprendiz y requiere aprobación. No puedes
+                    asignarte permisos administrativos.</p>
+            </div>
+            <footer class="auth-footer">© 2026 Bienestar al Aprendiz · SENA</footer>
+        </section>
+    </main>
+    <script src="../assets/js/auth.js" defer></script>
+</body>
+
+</html>

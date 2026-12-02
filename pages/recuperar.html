@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Recuperar acceso | Bienestar SENA</title>
+    <link rel="stylesheet" href="../assets/css/global.css">
+</head>
+
+<body class="auth-page">
+    <main class="simple-auth"><a class="back-link" href="../index.html">← Volver al inicio</a>
+        <div class="auth-card"><span class="eyebrow">ASISTENCIA DE CUENTA</span>
+            <h2>Recuperar acceso</h2>
+            <p>Escribe tu correo institucional. En producción recibirás un enlace de recuperación.</p>
+            <form id="recoverForm" class="form-stack"><label>Correo electrónico<input name="email" type="email" required
+                        placeholder="usuario@misena.edu.co"></label>
+                <p class="form-message" id="recoverMessage" role="status"></p><button
+                    class="btn btn-primary btn-full">Solicitar recuperación</button>
+            </form><small>En este prototipo la solicitud se simula localmente; no se envían correos.</small>
+        </div>
+    </main>
+    <script src="../assets/js/auth.js" defer></script>
+</body>
+
+</html>
